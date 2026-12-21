@@ -59,6 +59,7 @@ DAILY_REWARD_BY_DATE: dict[str, str] = {
     "2026-10-30": "card_daily_halloween_gene_hobgoblin",
     "2026-11-03": "card_daily_classic_bobby_blitzed",
     "2026-11-09": "card_daily_king_foul",
+    "2026-12-21": "card_daily_chipmas_tree",
 }
 
 

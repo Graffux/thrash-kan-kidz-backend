@@ -14589,6 +14589,20 @@ INITIAL_CARDS = [
         "is_daily_reward": True
     },
     {
+        "id": "card_daily_chipmas_tree",
+        "name": "Chipmas Tree",
+        "description": "Christmas Special Daily Challenge edition of Chipmas Tree.",
+        "rarity": "common",
+        "front_image_url": "https://raw.githubusercontent.com/Graffux/thrash-kan-kidz-frontend/main/frontend/assets/cards/daily_classics/chipmas_tree_daily_challenge_xmas.jpg",
+        "back_image_url": "https://raw.githubusercontent.com/Graffux/thrash-kan-kidz-frontend/main/frontend/assets/cards/daily_classics/daily_challenge_xmas_back.png",
+        "coin_cost": 0,
+        "available": False,
+        "series": None,
+        "band": "Butchered Saint Nick",
+        "card_type": None,
+        "is_daily_reward": True
+    },
+    {
         "id": "card_daily_king_foul",
         "name": "King Foul",
         "description": "Daily Challenge edition of King Foul.",
